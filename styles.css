@@ -1,31 +1,33 @@
-/* Rota do Plantão — estilos (mobile primeiro, claro e escuro) */
+/* Rota do Plantão — estilos (mobile primeiro, claro e escuro)
+ * Paleta do Workshop Equilíbrio Feminino: ameixa #5A2736, vinho #8E3D55, vinho escuro #742C42,
+ * rosé #D8A0AE, dourado #D9B37A / #C89A57, creme #F9F4EE / #F5EFE8, linha #EAD9DE, texto suave #6E4B55. */
 :root {
-  --bg: #F5F3EE; --surface: #FFFFFF; --surface-2: #F8F6F1; --ink: #1A2A2E; --muted: #5B6A6E; --line: #E3DED3;
-  --pri: #0E5A63; --pri-ink: #FFFFFF; --pri-soft: #DDECEA; --pri-strong: #0A464D;
-  --acc: #C0622F;
-  --ok: #2B7349; --ok-soft: #DEEFE3; --warn: #8F620E; --warn-soft: #F7EACB; --bad: #AE3A2C; --bad-soft: #F6DEDA;
-  --info: #2C5C86; --info-soft: #E0EAF3;
-  --shadow: 0 1px 2px rgba(20, 35, 40, .05), 0 6px 18px rgba(20, 35, 40, .05);
+  --bg: #F9F4EE; --surface: #FFFFFF; --surface-2: #F5EFE8; --ink: #3A1B25; --muted: #6E4B55; --line: #EAD9DE;
+  --pri: #8E3D55; --pri-ink: #FFFFFF; --pri-soft: #F4E4E8; --pri-strong: #742C42;
+  --acc: #C89A57;
+  --ok: #3B7553; --ok-soft: #E3EFE6; --warn: #94661A; --warn-soft: #F7ECD8; --bad: #B4432B; --bad-soft: #F8E0D9;
+  --info: #6A5788; --info-soft: #EEEAF5;
+  --shadow: 0 1px 2px rgba(90, 39, 54, .06), 0 6px 18px rgba(90, 39, 54, .06);
   --r: 16px; --nav-h: 64px;
   --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px);
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-tema="claro"]) {
-    --bg: #0E1719; --surface: #152124; --surface-2: #1A292C; --ink: #E5ECEA; --muted: #95A5A7; --line: #26393C;
-    --pri: #5DBEB6; --pri-ink: #04201F; --pri-soft: #183A3A; --pri-strong: #8AD6CF;
-    --acc: #E9935F;
-    --ok: #6CC490; --ok-soft: #16322A; --warn: #E3B65C; --warn-soft: #382E16; --bad: #EE7F6E; --bad-soft: #3C1F1B;
-    --info: #86B5DD; --info-soft: #1A2C3D;
+    --bg: #1E1015; --surface: #29161D; --surface-2: #321C24; --ink: #F4E9EC; --muted: #C9B3B9; --line: #47272F;
+    --pri: #D8A0AE; --pri-ink: #3A1520; --pri-soft: #4A2331; --pri-strong: #EBC6CF;
+    --acc: #D9B37A;
+    --ok: #7CC898; --ok-soft: #1C3327; --warn: #E3BF80; --warn-soft: #3D2F19; --bad: #F08B78; --bad-soft: #45211B;
+    --info: #BCAEDD; --info-soft: #2B2338;
     --shadow: none; color-scheme: dark;
   }
 }
 :root[data-tema="escuro"] {
-  --bg: #0E1719; --surface: #152124; --surface-2: #1A292C; --ink: #E5ECEA; --muted: #95A5A7; --line: #26393C;
-  --pri: #5DBEB6; --pri-ink: #04201F; --pri-soft: #183A3A; --pri-strong: #8AD6CF;
-  --acc: #E9935F;
-  --ok: #6CC490; --ok-soft: #16322A; --warn: #E3B65C; --warn-soft: #382E16; --bad: #EE7F6E; --bad-soft: #3C1F1B;
-  --info: #86B5DD; --info-soft: #1A2C3D;
+  --bg: #1E1015; --surface: #29161D; --surface-2: #321C24; --ink: #F4E9EC; --muted: #C9B3B9; --line: #47272F;
+  --pri: #D8A0AE; --pri-ink: #3A1520; --pri-soft: #4A2331; --pri-strong: #EBC6CF;
+  --acc: #D9B37A;
+  --ok: #7CC898; --ok-soft: #1C3327; --warn: #E3BF80; --warn-soft: #3D2F19; --bad: #F08B78; --bad-soft: #45211B;
+  --info: #BCAEDD; --info-soft: #2B2338;
   --shadow: none; color-scheme: dark;
 }
 
@@ -402,7 +404,7 @@ details.dobravel[open] > summary { margin-bottom: 8px; }
 .passos-intro p { margin: 2px 0 0; color: var(--muted); font-size: 14.5px; }
 
 /* ---------- sheet ---------- */
-.sheet { position: fixed; inset: 0; z-index: 50; background: rgba(8, 18, 20, .45); display: flex; align-items: flex-end; justify-content: center; }
+.sheet { position: fixed; inset: 0; z-index: 50; background: rgba(40, 14, 22, .45); display: flex; align-items: flex-end; justify-content: center; }
 .sheet[hidden] { display: none; }
 .sheet-painel {
   width: 100%; max-width: 620px; max-height: 90vh; overflow-y: auto; overscroll-behavior: contain;

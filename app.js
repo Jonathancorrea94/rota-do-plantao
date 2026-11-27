@@ -6,7 +6,7 @@
 (function () {
   const C = window.CONTEUDO;
   const CHAVE = 'rota-do-plantao:v1';
-  const VERSAO = '1.0.0';
+  const VERSAO = '1.1.0';
 
   /* ================= utilidades ================= */
   const $ = (s, r = document) => r.querySelector(s);
@@ -58,7 +58,7 @@
     alerta: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>',
     pendencia: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12h8"/></svg>'
   };
-  const LOGO = '<svg viewBox="0 0 64 64" aria-hidden="true" class="logo"><rect width="64" height="64" rx="14" fill="var(--pri)"/><path d="M17 46c4-12 12-6 16-15s8-11 14-13" fill="none" stroke="var(--pri-ink)" stroke-width="4.5" stroke-linecap="round"/><circle cx="17" cy="46" r="4.5" fill="var(--pri-ink)"/><circle cx="33" cy="31" r="3.5" fill="var(--pri-ink)"/><circle cx="47" cy="18" r="5.5" fill="var(--acc)"/></svg>';
+  const LOGO = '<svg viewBox="0 0 64 64" aria-hidden="true" class="logo"><rect width="64" height="64" rx="14" fill="#8E3D55"/><path d="M17 46c4-12 12-6 16-15s8-11 14-13" fill="none" stroke="#F9F4EE" stroke-width="4.5" stroke-linecap="round"/><circle cx="17" cy="46" r="4.5" fill="#F9F4EE"/><circle cx="33" cy="31" r="3.5" fill="#F9F4EE"/><circle cx="47" cy="18" r="5.5" fill="#D9B37A"/></svg>';
 
   /* ================= estado ================= */
   function estadoInicial() {
@@ -812,7 +812,7 @@
     document.documentElement.dataset.tema = t;
     const escuro = t === 'escuro' || (t === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', escuro ? '#0E1719' : '#F5F3EE');
+    if (meta) meta.setAttribute('content', escuro ? '#1E1015' : '#F9F4EE');
   }
   function render() {
     aplicarTema();

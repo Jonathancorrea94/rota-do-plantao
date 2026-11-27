@@ -1,6 +1,6 @@
 /* Rota do Plantão — service worker: deixa o app disponível sem internet.
  * Ao publicar uma nova versão, altere VERSAO para que os aparelhos recebam a atualização. */
-const VERSAO = 'rota-v1.0.0';
+const VERSAO = 'rota-v1.1.0';
 const ARQUIVOS = [
   './',
   './index.html',
